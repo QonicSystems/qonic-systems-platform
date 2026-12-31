@@ -1,20 +1,12 @@
-node_modules/
-.next/
-coverage/
-test-results/
-playwright-report/
-next-env.d.ts
-*.tsbuildinfo
-
-# Environment — Prisma (migrate/seed/studio) reads a plain `.env` by default,
-# so it must be ignored or DATABASE_URL gets committed.
-.env
+.DS_Store
 .env*
 !.env.example
-
-# Prisma generated client
-lib/generated/
-
-/lib/generated/prisma
 .storage/
-.vercel
+.vercel/
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+playwright-report/
+test-results/
+*.log

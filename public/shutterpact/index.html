@@ -54,8 +54,6 @@
     }
     a.btn:hover { transform: translateY(-2px); }
     .btn--primary { background: var(--accent); color: #111; }
-    .btn--ghost { border: 1px solid #333; color: #eaeaea; }
-    .btn--ghost:hover { border-color: var(--accent); color: #fff; }
 
     footer { position: absolute; bottom: 1.4rem; left: 0; right: 0; z-index: 1; color: #666; font-size: .8rem; }
   </style>
@@ -84,8 +82,7 @@
     <p class="wink">(Yes, that was three photography puns in one sentence. We'll see ourselves out.)</p>
 
     <div class="actions">
-      <a class="btn btn--primary" id="link-consulting" href="https://consulting.qonicsystems.com">Visit Qonic Consulting →</a>
-      <a class="btn btn--ghost" id="link-home" href="https://qonicsystems.com">Back to Qonic Systems</a>
+      <a class="btn btn--primary" id="link-home" href="https://qonicsystems.com">Back to Qonic Systems</a>
     </div>
   </main>
 
@@ -97,8 +94,8 @@
     (function () {
       var loc = window.location;
       var port = loc.port ? ':' + loc.port : '';
-      var apex = loc.hostname.replace(/^(www|consulting|shutterpact)\./, '');
-      document.getElementById('link-consulting').href = loc.protocol + '//consulting.' + apex + port + '/';
+      if (loc.hostname !== 'shutterpact.qonicsystems.localhost') return;
+      var apex = 'qonicsystems.localhost';
       document.getElementById('link-home').href = loc.protocol + '//' + apex + port + '/';
     })();
   </script>
