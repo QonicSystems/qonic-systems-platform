@@ -1,0 +1,5 @@
+@import 'tailwindcss';
+@import './system.css';
+@import './home.css';
+@import './content.css';
+@import './contact.css';
